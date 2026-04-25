@@ -225,7 +225,7 @@ export function CSVUpload() {
                 onClick={handleAnalyze}
                 disabled={loading}
                 size="lg"
-                className="bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white shadow-xl shadow-indigo-500/20 cursor-pointer"
+                className="bg-linear-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white shadow-xl shadow-indigo-500/20 cursor-pointer"
               >
                 {loading ? (
                   <>

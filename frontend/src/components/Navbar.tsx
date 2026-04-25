@@ -28,7 +28,7 @@ export function Navbar() {
       <nav className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 group">
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-cyan-400 flex items-center justify-center group-hover:shadow-lg group-hover:shadow-indigo-500/20 transition-shadow">
+          <div className="w-8 h-8 rounded-lg bg-linear-to-br from-indigo-500 to-cyan-400 flex items-center justify-center group-hover:shadow-lg group-hover:shadow-indigo-500/20 transition-shadow">
             <Brain className="w-4 h-4 text-white" />
           </div>
           <span className="text-lg font-bold tracking-tight">
@@ -54,7 +54,7 @@ export function Navbar() {
           <Link href="/demo">
             <Button
               size="sm"
-              className="bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white shadow-lg shadow-indigo-500/20 cursor-pointer"
+              className="bg-linear-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white shadow-lg shadow-indigo-500/20 cursor-pointer"
             >
               Try Demo
             </Button>
@@ -92,7 +92,7 @@ export function Navbar() {
             <Link href="/demo" onClick={() => setMobileOpen(false)}>
               <Button
                 size="sm"
-                className="w-full bg-gradient-to-r from-indigo-600 to-indigo-500 text-white mt-2 cursor-pointer"
+                className="w-full bg-linear-to-r from-indigo-600 to-indigo-500 text-white mt-2 cursor-pointer"
               >
                 Try Demo
               </Button>

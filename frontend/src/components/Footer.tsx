@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-indigo-500 to-cyan-400 flex items-center justify-center">
+            <div className="w-7 h-7 rounded-lg bg-linear-to-br from-indigo-500 to-cyan-400 flex items-center justify-center">
               <Brain className="w-3.5 h-3.5 text-white" />
             </div>
             <span className="text-base font-bold tracking-tight">

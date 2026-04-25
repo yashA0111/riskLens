@@ -36,7 +36,7 @@ const pillars = [
 export function SolutionSection() {
   return (
     <section className="py-24 relative">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-indigo-950/10 to-transparent" />
+      <div className="absolute inset-0 bg-linear-to-b from-transparent via-indigo-950/10 to-transparent" />
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <motion.div

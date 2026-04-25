@@ -17,7 +17,7 @@ export function CTASection() {
           className="relative overflow-hidden rounded-3xl"
         >
           {/* Background */}
-          <div className="absolute inset-0 bg-gradient-to-br from-indigo-600/20 via-indigo-900/20 to-cyan-600/20" />
+          <div className="absolute inset-0 bg-linear-to-br from-indigo-600/20 via-indigo-900/20 to-cyan-600/20" />
           <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-500/10 rounded-full blur-[100px]" />
           <div className="absolute bottom-0 left-0 w-80 h-80 bg-cyan-500/10 rounded-full blur-[100px]" />
 
@@ -34,7 +34,7 @@ export function CTASection() {
               <Link href="/demo">
                 <Button
                   size="lg"
-                  className="bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white shadow-xl shadow-indigo-500/20 cursor-pointer group"
+                  className="bg-linear-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white shadow-xl shadow-indigo-500/20 cursor-pointer group"
                 >
                   Launch Demo
                   <ArrowRight className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" />

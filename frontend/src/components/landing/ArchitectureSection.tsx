@@ -76,7 +76,7 @@ export function ArchitectureSection() {
               className={`glass-strong rounded-2xl p-6 border ${layer.borderColor} relative overflow-hidden group`}
             >
               {/* Background gradient */}
-              <div className={`absolute inset-0 bg-gradient-to-r ${layer.gradient} opacity-0 group-hover:opacity-100 transition-opacity`} />
+              <div className={`absolute inset-0 bg-linear-to-r ${layer.gradient} opacity-0 group-hover:opacity-100 transition-opacity`} />
 
               <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>

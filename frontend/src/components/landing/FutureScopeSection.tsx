@@ -51,7 +51,7 @@ const futureItems = [
 export function FutureScopeSection() {
   return (
     <section id="future" className="py-24 relative scroll-mt-20">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-purple-950/10 to-transparent" />
+      <div className="absolute inset-0 bg-linear-to-b from-transparent via-purple-950/10 to-transparent" />
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <motion.div

@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
   // Disable x-powered-by header  
   poweredByHeader: false,
 
+  ...(process.env.ALLOWED_DEV_ORIGINS 
+    ? { allowedDevOrigins: process.env.ALLOWED_DEV_ORIGINS.split(",") } 
+    : {}),
+
   // Production security headers
   async headers() {
     return [
